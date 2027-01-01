@@ -1,74 +1,43 @@
-# 🌞 Sunshine Gym Tracker
+# Sunshine Gym Tracker
 
-**Sunshine Gym Tracker** is a simple, interactive web application designed to help users track their gym attendance and workouts. Whether you're a student trying to stay fit or someone who loves organizing fitness routines, this project makes logging exercises easy and efficient.
+A simple web page for writing down one gym visit: who came, when, and what they trained.
 
----
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=flat&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
-## 📌 Project Features
+**Live demo:** not hosted yet. It is one HTML file, so you can open it directly.
 
-- ✅ **Login System** — Enter your name and roll number to begin tracking.
-- 📅 **Attendance Tracking** — Record the date, check-in, and check-out times.
-- 🏋️‍♀️ **Workout Logging** — Choose from a variety of exercises and log your sets and reps.
-- 📊 **Summary Page** — Review all your entries before submission.
-- 🙌 **Thank You Message** — Motivational final screen after successful submission.
-- 🔁 **Restart Option** — Start again anytime with a single click.
+## How it works
 
----
+```mermaid
+flowchart LR
+    W["Welcome"] --> L["Name and<br/>roll number"]
+    L --> A["Date, time in<br/>and time out"]
+    A --> X["Exercise,<br/>sets and reps"]
+    X --> S["Summary"]
+    S --> T["Thank you"]
+    T -- "start again" --> W
+```
 
-## 🖥️ How to Use
+Each step checks that every field is filled in before moving on.
 
-1. Open the `gym.html` file in a web browser.
-2. Click **“Get Started”**.
-3. Fill in your details on each screen (Name, Roll Number, Date, Time, Workout).
-4. Submit to complete the log.
-5. View the thank-you message or restart the process.
+## Run it
 
----
+```bash
+git clone https://github.com/Vaishnavikillamsetty/sunshine-gym-tracker.git
+```
 
-## 🌍 Live Demo
+Open `Sunshine-Gym-Tracker/gym.html` in a browser. There is nothing to install.
 
-> Once hosted with GitHub Pages, you can access the live version here:  
-https://vaishnavikillamsetty.github.io/sunshine-gym-tracker/
+## Current limits
 
----
+Entries are not saved. They disappear when the page is closed or restarted, and the login step only asks for a name and roll number.
 
-## 🛠️ Built With
+## Ideas for later
 
-- **HTML** – Structure and layout
-- **CSS** – Styling and visual design
-- **JavaScript** – Interactivity and dynamic data handling
+Saved history, progress charts and a better layout for phones.
 
----
+## Credits
 
-## 📸 Screenshot Preview
-
-> *(You can insert a screenshot here once the site is live)*  
-![screenshot](image/gym1.jpg)
-
-
----
-
-## 🧑‍💻 Developer Info
-
-**Developed by:** *Team Sunshine (Vaishnavi & team)*  
-**Year:** 2024  
-**Contact:** LinkedIn: https://www.linkedin.com/in/vaishnavi-killamsetty-bb0517314?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_ap
-             github: https://github.com/vaishnavikillamsetty
-
----
-
-## 💡 Future Improvements
-
-- Add a database to store logs permanently
-- Allow user profiles and history tracking
-- Mobile responsive design
-- Add charts and graphs for performance tracking
-
----
-
-## 📃 License
-
-This project is open for personal or educational use. Please give credit if you reuse or build upon this work.
-
----
-
+Made by Team Sunshine (Vaishnavi and team), 2024. Free for personal and educational use. Please give credit if you reuse it.
